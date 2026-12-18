@@ -2,38 +2,56 @@
 <html>
 <head>
 <title>Daniel Bitoba - CV</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-body{font-family:Arial;background:#0a66c2;padding:15px;margin:0}
-.box{background:white;max-width:700px;margin:auto;padding:30px;border-radius:15px;text-align:center}
-h1{color:#0a66c2;margin-bottom:5px}
-h2{color:#0a66c2;border-bottom:2px solid #0a66c2;text-align:left;padding-bottom:5px}
-p,li{text-align:left;line-height:1.7;color:#333}
-.skill{background:#e8f0fe;display:inline-block;padding:8px 15px;margin:5px;border-radius:20px}
-.btn{background:#0a66c2;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:10px}
-.whatsapp{background:#25D366;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:10px;margin-left:5px}
+body{font-family:Arial;background:#0a66c2;margin:0;padding:20px}
+.box{background:white;max-width:700px;margin:auto;padding:20px;border-radius:15px}
+h1{color:#0a66c2;text-align:center}
+h2{color:#0a66c2;border-bottom:2px solid #0a66c2;padding-bottom:5px}
+p{line-height:1.6}
+.skill{background:#e8f0fe;display:inline-block;padding:5px 10px;margin:3px;border-radius:10px}
+.btn{background:#0a66c2;color:white;padding:12px 20px;text-decoration:none;border-radius:10px;display:inline-block;margin:5px}
+.whatsapp{background:#25D366;color:white;padding:12px 20px;text-decoration:none;border-radius:10px;display:inline-block;margin:5px}
 </style>
 </head>
 <body>
 <div class="box">
 <h1>DANIEL BITOBA</h1>
 <p style="text-align:center"><b>Web Developer / IT Student</b><br>Damanko, Ghana</p>
+
 <h2>About Me</h2>
 <p>I am a young, motivated developer in training from Damanko. I am learning Web Development through Mimo and building real projects. I learn fast and I don't give up.</p>
+
 <h2>Skills</h2>
-<p style="text-align:center"><span class="skill">Computer Basics</span> <span class="skill">HTML</span> <span class="skill">CSS</span> <span class="skill">JavaScript</span> <span class="skill">Python</span> <span class="skill">GitHub</span></p>
+<p><span class="skill">Computer Basics</span> <span class="skill">HTML</span> <span class="skill">CSS</span> <span class="skill">JavaScript</span> <span class="skill">Python</span> <span class="skill">GitHub</span></p>
+
 <h2>Education</h2>
 <p><b>IT Student</b><br>Currently studying Information Technology</p>
+
 <h2>Learning Journey</h2>
 <p>✅ Mimo - Web Development & Python<br>✅ Completed HTML Lessons with 92% Accuracy<br>✅ Building My First CV Website</p>
+
 <h2>Projects</h2>
 <p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.</p>
+
+<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.<br><a href="https://danielbitoba-tech.github.io/Todo-app/">View Live App</a></p>
+
+<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.<br><a href="https://danielbitoba-tech.github.io/Barber-shop/">View Live Website</a></p>
+
 <h2>My Goal</h2>
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
-<h2>Contact</h2>
-<p style="text-align:center">📧 danielbitoba@gmail.com<br>🔗 github.com/danielbitoba-tech<br>📍 Damanko, Ghana</p>
-<a class="btn" href="mailto:danielbitoba@gmail.com">Contact Me</a>
-<a class="whatsapp" href="https://">WhatsApp Me</a>
+
+<p style="text-align:center">
+📧 danielbitoba@gmail.com<br>
+🔗 github.com/danielbitoba-tech<br>
+📍 Damanko, Ghana
+</p>
+
+<p style="text-align:center">
+<a class="btn" href="mailto:danielbitoba@gmail.com">Contact Me</a><br>
+<a class="whatsapp" href="https://wa.me/">WhatsApp Me</a>
+</p>
+<p style="text-align:center">© 2026 Daniel Bitoba</p>
 </div>
 </body>
 </html>
