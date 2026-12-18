@@ -18,7 +18,7 @@ p,li{text-align:left;line-height:1.7;color:#333}
 <div class="box">
 
 <!-- THIS BE YOUR PHOTO -->
-<img src="photo.jpg" class="photo">
+<img src="Photo.png" class="Photo">
 
 <h1>DANIEL BITOBA</h1>
 <p style="text-align:center"><b>Web Developer / IT Student</b><br>Damanko, Ghana</p>
