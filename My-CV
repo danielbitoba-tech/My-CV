@@ -11,12 +11,11 @@ h2{color:#0a66c2;border-bottom:2px solid #0a66c2;text-align:left;padding-bottom:
 p,li{text-align:left;line-height:1.7;color:#333}
 .skill{background:#e8f0fe;display:inline-block;padding:8px 15px;margin:5px;border-radius:20px}
 .btn{background:#0a66c2;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:10px}
-.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #0a66c2}
+.whatsapp{background:#25D366;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:10px;margin-left:5px}
 </style>
 </head>
 <body>
 <div class="box">
-<img src="photo.jpg" class="photo">
 <h1>DANIEL BITOBA</h1>
 <p style="text-align:center"><b>Web Developer / IT Student</b><br>Damanko, Ghana</p>
 <h2>About Me</h2>
@@ -32,8 +31,9 @@ p,li{text-align:left;line-height:1.7;color:#333}
 <h2>My Goal</h2>
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
 <h2>Contact</h2>
-<p style="text-align:center">📧 danielbitoba@gmail.com<br>🔗 github.com/danielbitoba-tech<br>📍 Damanko, Ghana</p>
+<p style="text-align:center">📧 danielbitoba@gmail.com<br>📱 0553066672<br>🔗 github.com/danielbitoba-tech<br>📍 Damanko, Ghana</p>
 <a class="btn" href="mailto:danielbitoba@gmail.com">Contact Me</a>
+<a class="whatsapp" href="https://wa.me/233553066672">WhatsApp Me</a>
 </div>
 </body>
 </html>
