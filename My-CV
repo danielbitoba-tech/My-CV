@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -12,6 +11,7 @@ h2{color:#0a4fd8;border-bottom:2px solid #0a4fd8;padding-bottom:3px}
 .skill{background:#e8f0fe;display:inline-block;padding:5px 10px;border-radius:20px;margin:3px;font-size:14px}
 .btn{background:#0a4fd8;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
 .whatsapp{background:#25D366;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
+.viewbtn{background:#0a4fd8;color:white;border:none;padding:10px;width:100%;border-radius:8px;font-weight:bold;font-size:15px;margin:6px 0;cursor:pointer}
 .callbtn{background:#0a4fd8;color:white;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:6px 0}
 .wabtn{background:#25D366;color:white;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:6px 0}
 .hiddenbox{display:none;text-align:center;background:#eef4ff;padding:15px;border-radius:10px;margin:6px 0}
@@ -38,10 +38,18 @@ a{text-decoration:none}
 <p>✅ Mimo - Web Development & Python<br>✅ Completed HTML Lessons with 92% Accuracy<br>✅ Building My First CV Website</p>
 
 <h2>Projects</h2>
-<p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.<br><a href="https://danielbitoba-tech.github.io/My-CV/" target="_blank">View Live Website</a></p>
-<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.<br><a href="https://danielbitoba-tech.github.io/To-Do-App/" target="_blank">View Live App</a></p>
-<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.<br><a href="https://danielbitoba-tech.github.io/Sharp-Cut-Barber-Shop/" target="_blank">View Live Website</a></p>
-<p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.<br><a href="https://danielbitoba-tech.github.io/Scientific-Calculator-App/" target="_blank">View Live App</a></p>
+
+<p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.</p>
+<a href="https://danielbitoba-tech.github.io/My-CV/" target="_blank"><button class="viewbtn">View Live Website</button></a>
+
+<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.</p>
+<a href="https://danielbitoba-tech.github.io/To-Do-App/" target="_blank"><button class="viewbtn">View Live App</button></a>
+
+<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.</p>
+<a href="https://danielbitoba-tech.github.io/Sharp-Cut-Barber-Shop/" target="_blank"><button class="viewbtn">View Live Website</button></a>
+
+<p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.</p>
+<a href="https://danielbitoba-tech.github.io/Scientific-Calculator-App/" target="_blank"><button class="viewbtn">View Live App</button></a>
 
 <h2>My Goal</h2>
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
@@ -49,30 +57,13 @@ a{text-decoration:none}
 <h2>Contact</h2>
 <p style="font-size:13px;color:#666;text-align:center">My contact is private. Press a button to reveal it.</p>
 
-<!-- CONTACT ME - HIDDEN UNTIL PRESS -->
 <button class="btn" onclick="showPhone()">Contact Me</button>
 <div id="phoneBox" class="hiddenbox">
 <b style="font-size:20px">0553066672</b><br>
 <a class="callbtn" href="tel:+233553066672">Call Now</a>
 </div>
 
-<!-- WHATSAPP ME - HIDDEN UNTIL PRESS -->
 <button class="whatsapp" onclick="showWhatsApp()">WhatsApp Me</button>
 <div id="waBox" class="hiddenbox">
 <b style="font-size:20px">0553066672</b><br>
-<a class="wabtn" href="https://wa.me/233553066672?text=Hello%20Daniel,%20I%20saw%20your%20CV" target="_blank">Open WhatsApp</a>
-</div>
-
-<p style="text-align:center">© 2026 Daniel Bitoba</p>
-</div>
-
-<script>
-function showPhone(){
-document.getElementById('phoneBox').style.display='block';
-}
-function showWhatsApp(){
-document.getElementById('waBox').style.display='block';
-}
-</script>
-</body>
-</html>
+<a class="wabtn" href="https://wa.me/233
