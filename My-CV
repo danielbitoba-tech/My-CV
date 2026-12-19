@@ -43,13 +43,16 @@ a{text-decoration:none}
 <a href="https://danielbitoba-tech.github.io/My-CV/" target="_blank"><button class="viewbtn">View Live Website</button></a>
 
 <p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.</p>
-<a href="https://danielbitoba-tech.github.io/To-Do-App/" target="_blank"><button class="viewbtn">View Live App</button></a>
+<a href="https://danielbitoba-tech.github.io/Todo_app/" target="_blank"><button class="viewbtn">View Live App</button></a>
 
 <p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.</p>
-<a href="https://danielbitoba-tech.github.io/Sharp-Cut-Barber-Shop/" target="_blank"><button class="viewbtn">View Live Website</button></a>
+<a href="https://danielbitoba-tech.github.io/Barber-shop/" target="_blank"><button class="viewbtn">View Live Website</button></a>
+
+<p><b>Age Calculator App</b><br>Built an Age Calculator with JavaScript - enter your date of birth and it calculates your age in years.</p>
+<a href="https://danielbitoba-tech.github.io/Age-calculator-app/" target="_blank"><button class="viewbtn">View Live App</button></a>
 
 <p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.</p>
-<a href="https://danielbitoba-tech.github.io/Scientific-Calculator-App/" target="_blank"><button class="viewbtn">View Live App</button></a>
+<a href="https://danielbitoba-tech.github.io/Calculator-app/" target="_blank"><button class="viewbtn">View Live App</button></a>
 
 <h2>My Goal</h2>
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
@@ -66,4 +69,19 @@ a{text-decoration:none}
 <button class="whatsapp" onclick="showWhatsApp()">WhatsApp Me</button>
 <div id="waBox" class="hiddenbox">
 <b style="font-size:20px">0553066672</b><br>
-<a class="wabtn" href="https://wa.me/233
+<a class="wabtn" href="https://wa.me/233553066672?text=Hello%20Daniel,%20I%20saw%20your%20CV" target="_blank">Open WhatsApp</a>
+</div>
+
+<p style="text-align:center">© 2026 Daniel Bitoba</p>
+</div>
+
+<script>
+function showPhone(){
+document.getElementById('phoneBox').style.display='block';
+}
+function showWhatsApp(){
+document.getElementById('waBox').style.display='block';
+}
+</script>
+</body>
+</html>
