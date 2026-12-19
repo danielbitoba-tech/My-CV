@@ -12,6 +12,9 @@ h2{color:#0a4fd8;border-bottom:2px solid #0a4fd8;padding-bottom:3px}
 .skill{background:#e8f0fe;display:inline-block;padding:5px 10px;border-radius:20px;margin:3px;font-size:14px}
 .btn{background:#0a4fd8;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
 .whatsapp{background:#25D366;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
+.callbtn{background:#0a4fd8;color:white;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:6px 0}
+.wabtn{background:#25D366;color:white;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:6px 0}
+.hiddenbox{display:none;text-align:center;background:#eef4ff;padding:15px;border-radius:10px;margin:6px 0}
 p{line-height:1.6}
 a{text-decoration:none}
 </style>
@@ -44,18 +47,32 @@ a{text-decoration:none}
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
 
 <h2>Contact</h2>
-<p style="font-size:13px;color:#666;text-align:center">Press a button below to reach me. My contact is private.</p>
+<p style="font-size:13px;color:#666;text-align:center">My contact is private. Press a button to reveal it.</p>
 
-<!-- 0553066672 HIDDEN INSIDE BOTH BUTTONS -->
-<a href="tel:+233553066672">
-<button class="btn">Contact Me</button>
-</a>
+<!-- CONTACT ME - HIDDEN UNTIL PRESS -->
+<button class="btn" onclick="showPhone()">Contact Me</button>
+<div id="phoneBox" class="hiddenbox">
+<b style="font-size:20px">0553066672</b><br>
+<a class="callbtn" href="tel:+233553066672">Call Now</a>
+</div>
 
-<a href="https://wa.me/233553066672?text=Hello%20Daniel,%20I%20saw%20your%20CV" target="_blank">
-<button class="whatsapp">WhatsApp Me</button>
-</a>
+<!-- WHATSAPP ME - HIDDEN UNTIL PRESS -->
+<button class="whatsapp" onclick="showWhatsApp()">WhatsApp Me</button>
+<div id="waBox" class="hiddenbox">
+<b style="font-size:20px">0553066672</b><br>
+<a class="wabtn" href="https://wa.me/233553066672?text=Hello%20Daniel,%20I%20saw%20your%20CV" target="_blank">Open WhatsApp</a>
+</div>
 
 <p style="text-align:center">© 2026 Daniel Bitoba</p>
 </div>
+
+<script>
+function showPhone(){
+document.getElementById('phoneBox').style.display='block';
+}
+function showWhatsApp(){
+document.getElementById('waBox').style.display='block';
+}
+</script>
 </body>
 </html>
