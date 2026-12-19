@@ -4,57 +4,37 @@
 <title>Daniel Bitoba - CV</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-body{font-family:Arial;background:#0066cc;margin:0;padding:15px}
-.box{background:white;max-width:700px;margin:auto;padding:20px;border-radius:12px}
-h1{color:#0a4fd8;text-align:center;margin:0;font-size:28px}
-h2{color:#0a4fd8;border-bottom:2px solid #0a4fd8;padding-bottom:3px}
-.skill{background:#e8f0fe;display:inline-block;padding:5px 10px;border-radius:20px;margin:3px;font-size:14px}
-.btn{background:#0a4fd8;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
-.whatsapp{background:#25D366;color:white;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:6px 0;cursor:pointer}
+body{font-family:Arial;background:#f0f0f0;margin:0;padding:20px}
+.box{background:white;max-width:700px;margin:auto;padding:25px;border-radius:15px}
+h1{color:#0a66c2;text-align:center}
+h2{color:#0a66c2;border-bottom:2px solid #0a66c2}
+.skill{background:#e8f0fe;display:inline-block;padding:5px 10px;border-radius:20px;margin:3px}
+.btn{background:#0a66c2;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;display:inline-block}
+.whatsapp{background:#25D366;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;display:inline-block}
 p{line-height:1.6}
-a{text-decoration:none}
 </style>
 </head>
 <body>
 <div class="box">
-<p style="text-align:center;margin:0">📍 Damanko, Ghana</p>
 <h1>DANIEL BITOBA</h1>
-<p style="text-align:center">Web Developer / IT Student</p>
-
+<p style="text-align:center">Web Developer / IT Student<br>Damanko, Ghana</p>
 <h2>About Me</h2>
 <p>I am a young, motivated developer in training from Damanko. I am learning Web Development through Mimo and building real projects. I learn fast and I don't give up.</p>
-
 <h2>Skills</h2>
 <p><span class="skill">Computer Basics</span> <span class="skill">HTML</span> <span class="skill">CSS</span> <span class="skill">JavaScript</span> <span class="skill">Python</span> <span class="skill">GitHub</span></p>
-
 <h2>Education</h2>
-<p>IT Student<br>Currently studying Information Technology</p>
-
+<p><b>IT Student</b><br>Currently studying Information Technology</p>
 <h2>Learning Journey</h2>
 <p>✅ Mimo - Web Development & Python<br>✅ Completed HTML Lessons with 92% Accuracy<br>✅ Building My First CV Website</p>
-
 <h2>Projects</h2>
-<p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.<br><a href="https://danielbitoba-tech.github.io/My-CV/" target="_blank">View Live App</a></p>
-<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.<br><a href="https://danielbitoba-tech.github.io/To-Do-App/" target="_blank">View Live App</a></p>
-<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.<br><a href="https://danielbitoba-tech.github.io/Sharp-Cut-Barber-Shop/" target="_blank">View Live Website</a></p>
-<p><b>Age Calculator App</b><br>Built an Age Calculator with JavaScript - enter your date of birth and it calculates your age in years.<br><a href="https://danielbitoba-tech.github.io/Age-Calculator-App/" target="_blank">View Live App</a></p>
-<p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.<br><a href="https://danielbitoba-tech.github.io/Scientific-Calculator-App/" target="_blank">View Live App</a></p>
-
+<p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.<br><a href="https://danielbitoba-tech.github.io/My-CV/">View Live Website</a></p>
+<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.<br><a href="https://danielbitoba-tech.github.io/Todo-app/">View Live App</a></p>
+<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.<br><a href="https://danielbitoba-tech.github.io/Barber-shop/">View Live Website</a></p>
+<p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.<br><a href="https://danielbitoba-tech.github.io/Calculator-app/">View Live App</a></p>
 <h2>My Goal</h2>
 <p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
-
-<h2>Contact</h2>
-<p style="font-size:13px;color:#666;text-align:center">Press a button below to reach me. My contact is private.</p>
-
-<!-- CONTACT HIDDEN - 0553066672 INSIDE ONLY -->
-<a href="tel:+233553066672">
-<button class="btn">Contact Me</button>
-</a>
-
-<a href="https://wa.me/233553066672?text=Hello%20Daniel,%20I%20saw%20your%20CV" target="_blank">
-<button class="whatsapp">WhatsApp Me</button>
-</a>
-
+<p style="text-align:center">📧 danielbitoba@gmail.com<br>🔗 github.com/danielbitoba-tech<br>📍 Damanko, Ghana</p>
+<p style="text-align:center"><a class="btn" href="mailto:danielbitoba@gmail.com">Contact Me</a> <a class="whatsapp" href="https://wa.me/">WhatsApp Me</a></p>
 <p style="text-align:center">© 2026 Daniel Bitoba</p>
 </div>
 </body>
