@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -19,15 +18,24 @@ p{line-height:1.6}
 <div class="box">
 <h1>DANIEL BITOBA</h1>
 <p style="text-align:center">Web Developer / IT Student<br>Damanko, Ghana</p>
-
 <h2>About Me</h2>
-<p>I am a young, motivated developer in training from Damanko. I am learning Web Development through Mimo and building real projects. I learn fast and I love to build.</p>
-
+<p>I am a young, motivated developer in training from Damanko. I am learning Web Development through Mimo and building real projects. I learn fast and I don't give up.</p>
 <h2>Skills</h2>
 <p><span class="skill">Computer Basics</span> <span class="skill">HTML</span> <span class="skill">CSS</span> <span class="skill">JavaScript</span> <span class="skill">Python</span> <span class="skill">GitHub</span></p>
-
 <h2>Education</h2>
 <p><b>IT Student</b><br>Currently studying Information Technology</p>
-
 <h2>Learning Journey</h2>
-<p>✅ Mimo - Web Development & Python<br>✅
+<p>✅ Mimo - Web Development & Python<br>✅ Completed HTML Lessons with 92% Accuracy<br>✅ Building My First CV Website</p>
+<h2>Projects</h2>
+<p><b>My Personal CV Website</b><br>Built and published my own CV website using HTML, CSS and GitHub Pages.<br><a href="https://danielbitoba-tech.github.io/My-CV/">View Live Website</a></p>
+<p><b>My To-Do App</b><br>Built a working To-Do App with JavaScript - add, mark done, delete tasks.<br><a href="https://danielbitoba-tech.github.io/Todo-app/">View Live App</a></p>
+<p><b>Sharp Cut Barber Shop Website</b><br>Built a business website for a barber shop with services, prices and WhatsApp booking.<br><a href="https://danielbitoba-tech.github.io/Barber-shop/">View Live Website</a></p>
+<p><b>Scientific Calculator App</b><br>Built a Scientific Calculator with JavaScript - numbers on top, symbols at bottom, with sin, cos, tan, square root, power and log.<br><a href="https://danielbitoba-tech.github.io/Calculator-app/">View Live App</a></p>
+<h2>My Goal</h2>
+<p>To become a professional Web Developer and build websites for businesses in Ghana and beyond.</p>
+<p style="text-align:center">📧 danielbitoba@gmail.com<br>🔗 github.com/danielbitoba-tech<br>📍 Damanko, Ghana</p>
+<p style="text-align:center"><a class="btn" href="mailto:danielbitoba@gmail.com">Contact Me</a> <a class="whatsapp" href="https://wa.me/">WhatsApp Me</a></p>
+<p style="text-align:center">© 2026 Daniel Bitoba</p>
+</div>
+</body>
+</html>
