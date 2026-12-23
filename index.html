@@ -5,29 +5,47 @@
 <title>DANIEL BITOBA - Web Developer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Arial,sans-serif;background:#0f0f0f;color:#fff;padding:16px}
-  .card{max-width:600px;margin:auto;background:#1a1a1a;border:1px solid #333;border-radius:18px;padding:22px}
-  h1{font-size:28px;text-transform:uppercase;letter-spacing:1px}
-  .tag{color:#00C853;font-weight:bold;margin:6px 0}
-  .bio{color:#aaa;line-height:1.6;font-size:15px}
-  h2{font-size:20px;border-bottom:2px solid #00C853;padding-bottom:6px;margin:22px 0 12px}
-  .skill{display:inline-block;background:#2D3666;color:#fff;padding:7px 13px;border-radius:20px;font-size:13px;margin:4px 4px 4px 0}
-  .project{background:#222;border:1px solid #333;border-radius:14px;padding:14px;margin-bottom:12px}
-  .project b{font-size:17px}
-  .project p{color:#aaa;font-size:14px;line-height:1.5;margin:6px 0 10px}
-  .project a{color:#00C853;text-decoration:none;font-weight:bold;font-size:14px}
-  .contact{color:#aaa;line-height:1.8}
-  .btn{display:inline-block;background:#2D3666;color:#fff;border:none;padding:10px 18px;border-radius:25px;font-size:14px;margin:6px 6px 0 0}
-  .btn2{background:#00C853}
-  #myNumber{display:none;background:#222;border:1px solid #333;border-radius:12px;padding:12px;margin-top:12px;text-align:center}
-  #myNumber b{font-size:22px;letter-spacing:2px}
-  #myNumber a{display:block;color:#00C853;text-decoration:none;margin-top:6px;font-weight:bold}
-  .foot{text-align:center;color:#888;font-size:12px;margin-top:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#0f0f0f;color:#fff;padding:16px}
+.card{max-width:600px;margin:auto;background:#1a1a1a;border:1px solid #333;border-radius:18px;padding:22px}
+h1{font-size:28px;text-transform:uppercase}
+.tag{color:#00C853;font-weight:bold;margin:6px 0}
+.bio{color:#aaa;line-height:1.6;font-size:15px}
+h2{font-size:20px;border-bottom:2px solid #00C853;padding-bottom:6px;margin:22px 0 12px}
+.skill{display:inline-block;background:#2D3666;padding:7px 13px;border-radius:20px;font-size:13px;margin:4px 4px 4px 0}
+.project{background:#222;border:1px solid #333;border-radius:14px;padding:14px;margin-bottom:12px}
+.project b{font-size:17px}
+.project p{color:#aaa;font-size:14px;margin:6px 0 10px;line-height:1.5}
+.project a{color:#00C853;text-decoration:none;font-weight:bold}
+.contact{color:#aaa;line-height:1.8}
+.btn{display:inline-block;background:#2D3666;color:#fff;border:none;padding:10px 18px;border-radius:25px;margin:6px 6px 0 0}
+.btn2{background:#00C853}
+#myNumber{display:none;background:#222;border:1px solid #333;border-radius:12px;padding:12px;margin-top:12px;text-align:center}
+#myNumber a{display:block;color:#00C853;text-decoration:none;margin-top:6px;font-weight:bold}
+.foot{text-align:center;color:#888;font-size:12px;margin-top:20px}
 </style>
 </head>
 <body>
 <div class="card">
-  <h1>DANIEL BITOBA</h1>
-  <p class="tag">Web Developer | Damanko, Ghana</p>
-  <p class="bio">Young developer from Damanko building simple, fast and beautiful websites with HTML & CSS. I build
+<h1>DANIEL BITOBA</h1>
+<p class="tag">Web Developer | Damanko, Ghana</p>
+<p class="bio">Young developer from Damanko building simple, fast and beautiful websites with HTML & CSS.</p>
+<h2>Skills</h2>
+<p><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">GitHub Pages</span></p>
+<h2>Projects</h2>
+<div class="project"><b>My Personal CV Website</b><p>My personal CV built with HTML & CSS.</p><a href="https://danielbitoba-tech.github.io/" target="_blank">View Live App ›</a></div>
+<div class="project"><b>Sharp Cut Barber Shop</b><p>Barber Shop website with services, prices and booking.</p><a href="https://danielbitoba-tech.github.io/Sharp-Cut-Barber-Shop/" target="_blank">View Live App ›</a></div>
+<div class="project"><b>Calculator App</b><p>Scientific Calculator with sin, cos, tan, log, square root.</p><a href="https://danielbitoba-tech.github.io/Calculator-App/" target="_blank">View Live App ›</a></div>
+<div class="project"><b>DB CALCULATOR V2 - Samsung Pro</b><p>Calculator with History, Unit Converter, Currency and more.</p><a href="https://danielbitoba-tech.github.io/DB-CALCULATOR-V2/" target="_blank">View Live App ›</a></div>
+<h2>Contact</h2>
+<p class="contact">📍 Damanko, Ghana<br>💻 GitHub: danielbitoba-tech</p>
+<button class="btn" onclick="showNumber()">Contact Me</button>
+<button class="btn btn2" onclick="showNumber()">WhatsApp Me</button>
+<div id="myNumber"><a href="https://wa.me/233XXXXXXXXX" target="_blank">Chat on WhatsApp</a><a href="tel:+233XXXXXXXXX">Call Now</a></div>
+</div>
+<p class="foot">© DANIEL BITOBA • Built with HTML & CSS</p>
+<script>
+function showNumber(){var n=document.getElementById('myNumber');n.style.display=(n.style.display==='block')?'none':'block';}
+</script>
+</body>
+</html>
